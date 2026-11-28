@@ -1,0 +1,59 @@
+key,en,ar
+app_title,Darb Intercity,درب
+search_trip,Search Trip,البحث عن رحلة
+origin,Origin,محطة المغادرة
+destination,Destination,محطة الوصول
+date,Date,تاريخ الرحلة
+available_trips,Available Trips,الرحلات المتاحة
+book_now,Book Now,احجز الآن
+seat_selection,Seat Selection,اختيار المقعد
+passenger_details,Passenger Details,بيانات الراكب
+name,Full Name,الاسم بالكامل
+phone,Phone Number,رقم المحمول
+email,Email Address,البريد الإلكتروني
+confirm_booking,Confirm Booking,تأكيد الحجز
+success,Booking Successful!,تم الحجز بنجاح!
+language_toggle,عربي,English
+departure_time,Departure Time,وقت المغادرة
+arrival_time,Arrival Time,وقت الوصول
+price,Price,السعر
+currency,EGP,جنيه
+remaining_seats,Remaining Seats,المقاعد المتبقية
+select_seat,Select your seat,اختر مقعدك
+seat_available,Available,متاح
+seat_unavailable,Booked,محجوز
+seat_selected,Selected,محدد
+next,Next,التالي
+back,Back,رجوع
+total_amount,Total Amount,الإجمالي
+required_field,This field is required,هذا الحقل مطلوب
+cairo,Cairo,القاهرة
+alexandria,Alexandria,الإسكندرية
+luxor,Luxor,الأقصر
+aswan,Aswan,أسوان
+hurghada,Hurghada,الغردقة
+sharm_el_sheikh,Sharm El Sheikh,شرم الشيخ
+no_trips_found,No trips found for this date,لا توجد رحلات متاحة في هذا التاريخ
+terms_conditions,I agree to the Terms and Conditions,أوافق على الشروط والأحكام
+front_of_bus,Front of bus,مقدمة الحافلة
+rear_of_bus,Rear of bus,نهاية الحافلة
+driver,Driver,السائق
+ticket_number,Ticket Number,رقم التذكرة
+error_same_city,Origin and Destination cannot be identical,لا يمكن أن تكون مدينة المغادرة والوصول متطابقتين
+error_past_date,Travel date cannot be in the past,لا يمكن اختيار تاريخ سفر في الماضي
+error_select_seat,Select 1 to 4 available seats,اختر من 1 إلى 4 مقاعد متاحة
+error_invalid_name,Name must be at least 3 letters long,يجب أن يتكون الاسم من 3 أحرف على الأقل
+error_invalid_phone,Enter a valid 11-digit Egyptian number,أدخل رقم هاتف مصري صحيح مكون من 11 رقماً
+error_invalid_email,Enter a valid email address,أدخل عنوان بريد إلكتروني صحيح
+trip_details,Trip Details,تفاصيل الرحلة
+booking_summary,Booking Summary,ملخص الحجز
+bus_class,Bus Class,درجة الحافلة
+economy,Economy,اقتصادية
+business,Business,بيزنس
+duration,Duration,مدة الرحلة
+hours_short,h,س
+minutes_short,min,د
+sold_out,Sold out,كامل العدد
+seats_selected,Seats selected,المقاعد المختارة
+settings,Settings,الإعدادات
+language,Language,اللغة
