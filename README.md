@@ -1,12 +1,15 @@
 # Darb – Intercity Bus Booking App
 
-**Darb** is a Flutter-based mobile application prototype designed to simplify intercity bus booking in Egypt. It allows users to search for available trips, select seats, enter passenger details, and review their booking summary through a simple and user-friendly interface.
+**Darb** is a Flutter-based mobile application prototype designed to simplify intercity bus booking in Egypt. It provides users with a smooth booking experience, allowing them to search for trips, select available seats, enter passenger details, and review their booking summary.
+
+**GitHub Repository:**  
+https://github.com/basmalamowfy/darb_booking_app
 
 ## Features
 
 - **Trip Search:** Search for trips by departure city, destination, and travel date.
 - **Trip Listings:** Display available trips with departure and arrival times, prices, and remaining seats.
-- **Seat Selection:** Interactive seat selection with a maximum of four seats per booking.
+- **Interactive Seat Selection:** Select available seats with a maximum of four seats per booking.
 - **Passenger Details:** Enter passenger information with form validation.
 - **Booking Summary:** Review trip details, passenger information, selected seats, and total price.
 - **Booking Confirmation:** Animated confirmation button with a success message.
@@ -56,7 +59,7 @@ assets/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/basmalamowfy/darb_booking_app.git
 ```
 
 2. Navigate to the project directory:
@@ -84,7 +87,7 @@ Darb supports two languages:
 - English
 - Arabic
 
-Users can switch between languages directly inside the application. The interface supports RTL and LTR layouts through Easy Localization.
+Users can switch between languages directly inside the application. The interface supports RTL and LTR layouts using Easy Localization.
 
 ## Data Source
 
@@ -94,7 +97,7 @@ The current project is a front-end prototype. Booking confirmation is demonstrat
 
 ## Validation
 
-Passenger information is validated before proceeding to the booking summary. The application also checks required search and seat-selection inputs.
+Passenger information is validated before proceeding to the booking summary. The application also validates required search inputs and seat selection.
 
 Detailed validation requirements are documented in:
 
@@ -105,7 +108,7 @@ Detailed validation requirements are documented in:
 - Backend integration.
 - Real-time trip availability.
 - Secure payment integration.
-- Actual booking management and ticket generation.
+- Booking management and digital ticket generation.
 
 ---
 
